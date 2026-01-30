@@ -1,0 +1,36 @@
+# Compiled Java classes
+*.class
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Node modules (if using npm)
+node_modules/
+package-lock.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Build outputs
+build/
+dist/
+target/
+
+# Log files
+*.log
+
+# Selenium screenshots (optional - comment out to include)
+# automation/screenshots/
+
+# Source files (keep only compiled JAR)
+# automation/*-sources.jar
